@@ -1,0 +1,16 @@
+services:
+  coderzay-travel-api:
+    image: coderzay-travel-api:latest
+    container_name: coderzay-travel-api
+    restart: unless-stopped
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:3010:4173"
+
+  coderzay-travel-web:
+    image: coderzay-travel-web:latest
+    container_name: coderzay-travel-web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3020:80"

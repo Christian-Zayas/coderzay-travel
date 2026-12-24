@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 50" width="80" height="50" role="img" aria-label="Vehículo genérico">
+  <path d="M69 25 14 4l10 21-10 21z" fill="#0f172a" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M61 25 23 11l7 14-7 14z" fill="#35d5ff" stroke-linejoin="round"/>
+  <circle cx="35" cy="25" r="4" fill="#0f172a"/>
+</svg>

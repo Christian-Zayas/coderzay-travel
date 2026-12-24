@@ -1,0 +1,46 @@
+{
+  "name": "coderzay-travel-voicebot",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start:preview": "npm run build && vite preview",
+    "serve:private": "npm run build && node server/private-server.mjs",
+    "start": "npm run serve:private",
+    "test": "npm run test:unit && node scripts/smoke-test.mjs",
+    "test:unit": "vitest run",
+    "test:e2e": "npx playwright test",
+    "test:e2e:headed": "npx playwright test --headed",
+    "test:e2e:update": "npx playwright test --update-snapshots",
+    "test:all": "npm run test:unit && npm run build && npm run test:e2e",
+    "pw:desktop": "npx playwright test --project=desktop-chromium",
+    "pw:iphone": "npx playwright test --project=iphone-webkit"
+  },
+  "dependencies": {
+    "@capacitor/browser": "^8.0.4",
+    "@capacitor/camera": "^8.2.4",
+    "@capacitor/cli": "^8.5.1",
+    "@capacitor/core": "^8.5.1",
+    "@capacitor/geolocation": "^8.2.2",
+    "@capacitor/ios": "^8.5.1",
+    "@google/genai": "^2.17.1",
+    "@vueuse/core": "^14.4.0",
+    "express": "^5.2.1",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "pinia": "^4.0.3",
+    "vue": "^3.5.40",
+    "ws": "^8.21.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@vitejs/plugin-vue": "^6.0.8",
+    "@vue/test-utils": "^2.5.0",
+    "jsdom": "^30.0.1",
+    "vite": "^8.2.0",
+    "vitest": "^4.1.11"
+  }
+}
